@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Webpage</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      background: #f9f9f9;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      background: #3498db;
+      border: none;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background: #2980b9;
+    }
+    img {
+      width: 200px;
+      margin: 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    img:hover {
+      transform: scale(1.1);
+    }
+    a {
+      display: block;
+      margin: 10px;
+      font-size: 18px;
+      color: #2c3e50;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Interactive Webpage Demo</h1>
+  </header>
+
+  <main>
+    <h2>Click the Buttons</h2>
+    <button onclick="showMessage()">Say Hello</button>
+    <button onclick="changeText()">Change Text</button>
+    <p id="text">This is some text that can change.</p>
+
+    <h2>Click the Image</h2>
+    <img src="https://via.placeholder.com/200" alt="Placeholder" onclick="toggleImage()" id="demoImage">
+
+    <h2>Useful Links</h2>
+    <a href="https://www.google.com" target="_blank">Go to Google</a>
+    <a href="https://www.wikipedia.org" target="_blank">Go to Wikipedia</a>
+  </main>
+
+  <footer>
+    <p>© 2025 Interactive Demo</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("Hello! You clicked the button.");
+    }
+
+    function changeText() {
+      document.getElementById("text").innerText = "🎉 The text has been changed!";
+    }
+
+    function toggleImage() {
+      let img = document.getElementById("demoImage");
+      if (img.src.includes("placeholder.com/200")) {
+        img.src = "https://via.placeholder.com/200/ff0000/ffffff?text=New+Image";
+      } else {
+        img.src = "https://via.placeholder.com/200";
+      }
+    }
+  </script>
+</body>
+</html>
